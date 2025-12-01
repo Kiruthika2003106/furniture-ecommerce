@@ -1,0 +1,198 @@
+.about{
+  float: left;
+  width: 100%;
+}
+
+  .stry .text{
+    text-align: left;
+  }
+  
+  /* Sections */
+  section.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+  
+  /* Images */
+  img.img-fluid.rounded.shadow {
+    border-radius: 0.5rem;
+   
+  }
+  
+  /* Mission/Vision text center alignment */
+  .py-5.bg-light h2.text-center {
+    margin-bottom: 2rem;
+  }
+  
+  .py-5.bg-light .row .col-md-6 {
+    padding: 1rem;
+  }
+  
+  /* Core values icons */
+  .fa-3x {
+    font-size: 3rem !important;
+  }
+  
+  .fa-leaf {
+    color: #228B22;
+  }
+  
+  .fa-cogs {
+    color: #DAA520;
+  }
+  
+  .fa-truck {
+    color: #4682B4;
+  }
+  
+  /* Core values container */
+  .py-5 .container > .row > div {
+    background-color: white;
+    padding: 2rem 1rem;
+    border-radius: 0.5rem;
+    
+  }
+  
+  .py-5 .container > .row > div h5 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: #212529;
+  }
+  
+  /* Closing Call to Action */
+  .py-5.bg-secondary {
+    background-color: #343a40 !important;
+    color: white;
+  }
+  
+  .py-5.bg-secondary .btn-light {
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 50rem;
+  }
+  
+  /* Responsive Adjustments */
+ 
+  
+  /* Tablets and large phones */
+  @media (max-width: 768px) {
+    
+  
+    .fa-3x {
+      font-size: 2.4rem !important;
+    }
+  
+    .py-5 .container > .row > div {
+      padding: 1.5rem 1rem;
+    }
+  }
+  
+  /* Mobile phones */
+  @media (max-width: 576px) {
+    
+  
+    .py-5 .container > .row {
+      text-align: center;
+    }
+  
+    .py-5 .container > .row > div {
+      margin-bottom: 1.5rem;
+    }
+  
+    .fa-3x {
+      font-size: 2rem !important;
+    }
+  }
+  /*about ends*/
+  /* cheack out starts*/
+
+  .out{
+    float: left;
+    width:100%;
+  }
+  .checkout-page {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f6f6f6;
+    border-radius: 8px;
+    
+  }
+  
+  .checkout-page h2 {
+    margin-bottom: 24px;
+  }
+  
+  .checkout-form section {
+    margin-bottom: 24px;
+  }
+  
+  .checkout-form input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+  
+  .payment-methods .payment-option {
+    
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .payment-extra {
+    margin-top: 10px;
+  }
+  
+  .inline-inputs {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .inline-inputs input {
+    width: 50%;
+  }
+  
+  .payment-note {
+    font-size: 14px;
+    color: #555;
+    margin-top: 6px;
+  }
+  
+  .order-summary {
+    background: #fff;
+    padding: 12px 14px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+  }
+  
+  .order-summary .row-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+  
+  .order-summary .total {
+    font-weight: 600;
+  }
+  
+  .place-order-btn {
+    margin-top: 16px;
+    width: 100%;
+    padding: 12px;
+    background-color:#DAA520;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /*slide slick starts here*/
+.slicker img{
+  width:80%;
+  
+}
